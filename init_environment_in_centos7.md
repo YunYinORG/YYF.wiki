@@ -1,11 +1,16 @@
-
+在centos7上创建YYF生产环境
+===========
+```
+wget https://gist.githubusercontent.com/NewFuture/edb2790a155d8c18b25f9fe4fa4230f9/raw/18460ba6f933b0c8f971c8539479aaa4a87514dd/init_centos7.sh
+```
+然后运行 或者执行以下程序
 ```sh
 #!/bin/bash
 
 #update source
 sudo yum install -y wget
-sudo mv /etc/yum.repos.d/CentOS-Base.repo /etc/yum.repos.d/CentOS-Base.repo.backup
-sudo wget https://lug.ustc.edu.cn/wiki/_export/code/mirrors/help/centos?codeblock=3 -O /etc/yum.repos.d/CentOS-Base.repo
+#sudo mv /etc/yum.repos.d/CentOS-Base.repo /etc/yum.repos.d/CentOS-Base.repo.backup
+#sudo wget https://lug.ustc.edu.cn/wiki/_export/code/mirrors/help/centos?codeblock=3 -O /etc/yum.repos.d/CentOS-Base.repo
 #add php yum source
 sudo rpm -Uvh https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
 sudo rpm -Uvh https://mirror.webtatic.com/yum/el7/webtatic-release.rpm

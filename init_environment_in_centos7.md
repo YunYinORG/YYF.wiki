@@ -1,9 +1,10 @@
 在centos7上创建YYF生产环境
 ===========
+下载脚本文件然后运行
 ```
 wget https://gist.githubusercontent.com/NewFuture/edb2790a155d8c18b25f9fe4fa4230f9/raw/18460ba6f933b0c8f971c8539479aaa4a87514dd/init_centos7.sh
 ```
-然后运行 或者执行以下程序
+或者执行以下命令
 ```sh
 #!/bin/bash
 

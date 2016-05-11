@@ -14,4 +14,6 @@
   4. 运行初始化脚本`./init.sh`，正常情况下会生成快速启动和快速关闭命令，下载过程能较长，然后会自动启动虚拟机和配置内部环境
 
 * ## Mac 用户
- 参照Linux 安装virtualbox，vagrant然后寻星初始化脚本 
+  1. 参照Linux 安装virtualbox，vagrant
+  2. 然后运行初始化脚本`./init.sh`
+ 

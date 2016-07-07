@@ -11,6 +11,7 @@
 ```
 # sudo yum install -y wget
 sudo rpm -Uvh https://mirror.webtatic.com/yum/el6/latest.rpm
+sudo rpm -Uvh  http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpm
 sudo yum makecache
 # sudo yum -y upgrade
 ```
@@ -42,7 +43,7 @@ php70w-devel php70w-pdo_mysql  php70w-mcrypt php70w-mbstring
 ```
 cd ~
 sudo yum install -y gcc
-curl https://pecl.php.net/get/yaf-3.0.3.tgz -O yaf.tgz
+curl -o yaf.tgz https://pecl.php.net/get/yaf-3.0.3.tgz
 tar zxvf yaf.tgz
 cd yaf-3.0.3/
 phpize
@@ -53,7 +54,7 @@ sudo make install
 
 #add yaf to php.ini
 ```
-sudo sh -c "echo $'\nextension=yaf.so\n[yaf]\nyaf.environ=product'>>/etc/php.ini"
+sudo sh -c "echo $'extension=yaf.so\n[yaf]\nyaf.environ=product'>>/etc/php.d/yaf.ini"
 sudo sh -c "echo '<?php phpinfo();?>'>/var/www/html/index.php"
 ```
 
@@ -70,5 +71,5 @@ sudo service httpd restart
 
 #adminer mysql mangement online
 ```
-sudo curl https://www.adminer.org/latest-mysql.php -O /var/www/html/adminer.php
+sudo curl -o /var/www/html/adminer.php https://www.adminer.org/latest-mysql.php
 ```

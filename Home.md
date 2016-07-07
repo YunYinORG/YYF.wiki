@@ -1,10 +1,25 @@
 YYF
 ============
 Yunyin Yaf FrameworK
-
 一个简单、安全、高效，基于Yaf扩展的RESTful框架
 
-## 环境配置
+
+## 基本环境
+
+#### PHP
+* PHP版本>5.4
+* 需要支持[YAF扩展](http://pecl.php.net/package/yaf)
+
+#### 数据库
+* Mysql 或者 MariaDB 主流版本均可
+
+
+#### 服务器
+* 无限制
+
+
+
+## 推荐环境配置
 
 PHP (with YAF) + MySQL
 
